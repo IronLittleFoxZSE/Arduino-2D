@@ -1,0 +1,51 @@
+MINI-ZADANIA NA ARDUINO UNO Z NAKŁADKĄ MULTI-FUNCTION SHIELD
+
+Wybierz zadanie i sprawdź, czy Twój program zachowuje się zgodnie z poleceniem.
+Do wszystkich zadań wystarczy Arduino Uno z nakładką.
+
+Piny nakładki
+LED1 = D13, LED2 = D12, LED3 = D11
+S1 = A1, S2 = A2, brzęczyk = D3, potencjometr = A0
+
+Diody i brzęczyk włączają się przy stanie LOW. Ustaw wejścia przycisków
+jako INPUT_PULLUP. Wciśnięty przycisk daje LOW. Odczyt potencjometru
+na Arduino Uno mieści się w zakresie od 0 do 1023.
+
+01. Dwa błyski i przerwa
+    LED1 ma mrugnąć dwa razy po 150 ms. Między błyskami zrób przerwę
+    150 ms, a po drugim błysku odczekaj sekundę. Powtarzaj sekwencję.
+
+02. Miganie na zmianę
+    Zapal LED1 na pół sekundy i zgaś LED2. Potem zgaś LED1 i zapal
+    LED2 na pół sekundy. Powtarzaj zamianę.
+
+03. Dzwonek na dwa przyciski
+    Włącz brzęczyk, kiedy S1 i S2 są wciśnięte jednocześnie.
+    Puszczenie dowolnego z nich ma wyłączyć dźwięk.
+
+04. Pamiętająca dioda
+    Po uruchomieniu LED1 ma być zgaszona. Naciśnij S1, żeby ją zapalić,
+    i S2, żeby ją zgasić. Po puszczeniu przycisków dioda ma zachować
+    swój stan. Przy wciśnięciu obu przycisków dioda ma zgasnąć.
+
+05. Szybko albo wolno
+    Gdy S1 jest puszczony, LED1 ma świecić przez 500 ms, a potem być
+    zgaszona przez 500 ms. Przy trzymaniu S1 oba czasy mają wynosić
+    150 ms. Sprawdzaj S1 przed każdym pełnym cyklem mignięcia.
+
+06. Środek skali
+    Zapal LED1 przy odczycie 0–341, LED2 przy 342–682, a LED3
+    przy 683–1023. W każdym położeniu potencjometru ma świecić
+    dokładnie jedna dioda.
+
+07. Alarm na końcu skali
+    Włącz brzęczyk, gdy odczyt potencjometru przekroczy 900.
+    Przy wartości 900 lub niższej brzęczyk ma milczeć. Po sprawdzeniu
+    programu dobierz własny próg i wypróbuj go na nakładce.
+
+08. Kod z przycisku
+    Wyświetlaj 0000, gdy przyciski są puszczone, 1111 podczas trzymania
+    S1 i 2222 podczas trzymania S2. Gdy oba są wciśnięte, pokaż 1111.
+    Skorzystaj z pliku Wyswietlacz.h z ćwiczenia „Liczba na wyświetlaczu”.
+    Użyj funkcji uruchomWyswietlacz(), ustawLiczbe() i odswiezWyswietlacz().
+    Odświeżaj wyświetlacz w każdym obiegu loop().
